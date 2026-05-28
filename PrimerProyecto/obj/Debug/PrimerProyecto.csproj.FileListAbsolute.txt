@@ -1,0 +1,9 @@
+C:\Users\jrodriguez5\OneDrive - Sicpa\JERLYN\APEC\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\obj\Debug\PrimerProyecto.csproj.AssemblyReference.cache
+C:\Users\jrodriguez5\OneDrive - Sicpa\JERLYN\APEC\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\obj\Debug\PrimerProyecto.csproj.CoreCompileInputs.cache
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\obj\Debug\PrimerProyecto.csproj.AssemblyReference.cache
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\obj\Debug\PrimerProyecto.csproj.CoreCompileInputs.cache
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\bin\Debug\PrimerProyecto.exe.config
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\bin\Debug\PrimerProyecto.exe
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\bin\Debug\PrimerProyecto.pdb
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\obj\Debug\PrimerProyecto.exe
+C:\Users\jrodriguez5\Desktop\CURSO_ENTREVISTA\PrimerProyecto\PrimerProyecto\obj\Debug\PrimerProyecto.pdb
